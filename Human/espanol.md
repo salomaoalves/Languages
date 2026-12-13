@@ -93,7 +93,7 @@ Imperativo | Imperativo Negativo | Se utiliza para prohibir o negar una acción.
 
 ## Indicativo
 
-### Presente de Indicativo ----------------------------------------------------------------------------------
+### Presente de Indicativo
 Indica una acción que ocurre en el momento de hablar o que se repite con frecuencia.
    - -ar: -o; -as; -a; -amos; -áis; -an
    - -er: -o; -es; -e; -emos; -éis; -en
@@ -113,13 +113,13 @@ CER/CIR -> Z\
 &nbsp;&nbsp;&nbsp;&nbsp;ocurre en la 1ª persona del singular
 
 
-### Pretérito Perfecto Compuesto ---------------------------------------------------------------------------
+### Pretérito Perfecto Compuesto
 Se utiliza para expresar acciones que tuvieron lugar en el pasado reciente o que de alguna manera están relacionadas con el presente.\
 Suele ir acompañado de algunos marcadores temporales.\
 &nbsp;&nbsp;&nbsp; - el verbo **haber** *(en presente)* + el verbo principal *(en participio)*
 
 
-### Pretérito Perfecto Simple --------------------------------------------------------------------------
+### Pretérito Perfecto Simple
 *también llamado Pretérito Indefinido; en pt es llamado Pretérito Perfeito*\
 Indica que la acción tuvo lugar en el pasado y también se completó en el pasado.
    - -ar: -é; -aste; -ó; -amos; -asteis; -aron
@@ -137,7 +137,7 @@ CAR -> qu | ZAR -> c | GAR -> gu + conjugación normal\
 &nbsp;&nbsp;&nbsp;&nbsp;ocurre en la 1ª persona del singular
 
 
-### Pretérito Imperfecto -------------------------------------------------------------------------
+### Pretérito Imperfecto
 Indica una acción que sucedió en el pasado (una acción continua) pero no sabemos si se completó o no; también expresa cortesía.
    - -ar: -aba; -abas; -aba; -ábamos; -abais; -aban
    - -er: -ía; -ías; -ía; -íamos; -íais; -ían
@@ -157,7 +157,7 @@ Indica una acción que sucedió en el pasado (una acción continua) pero no sabe
 &nbsp;&nbsp;&nbsp;- *¿Qué **deseaba**?*
 
 
-### Pretérito Pluscuamperfecto ---------------------------------------------------------------------------
+### Pretérito Pluscuamperfecto
 *en pt es llamado Pretérito Mais-que-perfeito*\
 Expresa una acción en el pasado que sucedió antes de otra acción en el pasado.\
 &nbsp;&nbsp;&nbsp; - el verbo **haber** *(en imperfecto de indicativo)* + el verbo **principal** *(en participio)*
@@ -167,7 +167,7 @@ Expresa una acción en el pasado que sucedió antes de otra acción en el pasado
 &nbsp;&nbsp;&nbsp;- *Nunca me **habían regalado** un libro.*
 
 
-### Futuro Imperfecto/Simple ---------------------------------------------------------------------------
+### Futuro Imperfecto/Simple
 Expresa una acción que sucederá en el futuro; dar órdenes; retrasar y anticipar objeciones al interlocutor.\
 Puede tener algunas perífrasis verbales:\
 &nbsp;&nbsp;(1) **ir** *(presente/imperfecto indicativo)* + **a** + el verbo **principal** *(en infinitivo)*;\
@@ -188,7 +188,7 @@ Puede tener algunas perífrasis verbales:\
 &nbsp;&nbsp;&nbsp;- *¡**Tendré** que trabajar hasta tarde!*
 
 
-### Futuro Perfecto/Compuesto ---------------------------------------------------------------------------
+### Futuro Perfecto/Compuesto
 Indica una acción que aún sucederá en el futuro, pero que ciertamente terminará antes de otra acción.\
 También se usa para expresar sorpresa, desaprobación o indignación en exclamaciones; hacer suposiciones sobre el pasado.\
 &nbsp;&nbsp;&nbsp; - el verbo **haber** *(futuro imperfecto indicativo)* + el verbo **principal** *(participio)*
@@ -198,7 +198,7 @@ También se usa para expresar sorpresa, desaprobación o indignación en exclama
 &nbsp;&nbsp;&nbsp; - *¡**Habrase visto** semejante grosería!*
 
 
-### Condicional Simple ---------------------------------------------------------------------------
+### Condicional Simple
 *en pt es llamado Futuro do Pretérito*\
 Expresa una acción futura en relación con una acción pasada.\
 También expresa deseos y consejos; indica probabilidad.\
@@ -211,7 +211,7 @@ Las raíces irregulares son las mismas que las del futuro simple.\
 &nbsp;&nbsp;&nbsp; - *¿**Podrías** decirme la hora?*
 
 
-### Condicional Compuesto ------------------------------------------------------------------------------
+### Condicional Compuesto
 Expresa una acción futura y ya terminada en relación con una acción en el pasado.\
 Expresa una acción no realizada en el pasado; expresa situaciones irreales en oraciones condicionales en tiempo pasado.\
 &nbsp;&nbsp;&nbsp; - el verbo **haber** *(condicional simple)* + el verbo **principal** *(participio)*
@@ -223,7 +223,7 @@ Expresa una acción no realizada en el pasado; expresa situaciones irreales en o
 
 ## Subjuntivo
 
-### Presente ---------------------------------------------------------------------------
+### Presente
 Indica algún evento que aún no ha sucedido o puede no suceder, además de expresar un deseo, probabilidades y sentimientos.\
   - -ar: -e; -es; -e; -emos; -éis; -en
   - -er/ir: -a; -as; -a; -amos; -áis; -an
@@ -245,7 +245,7 @@ E -> IE | O/U -> UE | E -> I\
 &nbsp;&nbsp;&nbsp; - *Cuando **llegue** a casa, te llamo.*
 
 
-### Pretérito Imperfecto ---------------------------------------------------------------------------
+### Pretérito Imperfecto
 Indica ideas hipotéticas o hechos que pueden no ocurrir.
   - -ar: -ara; -aras; -ara; -áramos; -arais; -aran
   - -ar: -ase; -ases; -ase; -ásemos; -aseis; -asen
@@ -272,7 +272,7 @@ con dos vocales seguidas\
 &nbsp;&nbsp;&nbsp; - *Fueras donde fueras, te acompañaríamos.*
 
 
-### Pretérito Perfecto -----------------------------------------------------------------------
+### Pretérito Perfecto
 Expresa un hecho dudoso o hipotético que pudo haber ocurrido en el pasado\
 &nbsp;&nbsp;&nbsp; - el verbo **haber** *(en presente subjuntivo)* + el verbo **principal** *(participio)*
 
@@ -282,7 +282,7 @@ Expresa un hecho dudoso o hipotético que pudo haber ocurrido en el pasado\
 &nbsp;&nbsp;&nbsp; - *No creo que Raúl se **haya ido** sin despedirse.*
 
 
-### Pretérito Pluscuamperfecto ------------------------------------------------------------------------
+### Pretérito Pluscuamperfecto
 Siempre indicará un evento en el pasado que no tuvo lugar\
 &nbsp;&nbsp;&nbsp; - el verbo **haber** *(en pretérito imperfecto subjuntivo)* + el verbo **principal** *(participio)*
 
@@ -295,7 +295,7 @@ Siempre indicará un evento en el pasado que no tuvo lugar\
 ## Imperativo
 no tiene conjugación en la primera persona del singular (yo)
 
-### Afirmativo --------------------------------------------------------------------
+### Afirmativo
   - -ar: -a; -e; -emos; -ad; -en
   - -er: -e; -a; -amos; -ed; -an
   - -ir: -e; -a; -amos; -id; -an
@@ -317,7 +317,7 @@ no tiene conjugación en la primera persona del singular (yo)
 &nbsp;&nbsp;&nbsp; - *Lucía, **vigila** un momento a los niños.*
 
 
-### Negativo ------------------------------------------------------------------------
+### Negativo
 las formas coinciden con las del presente de subjuntivo
   - -ar: -e; -es; -e; -emos; -éis; -en
   - -er/ir: -a; -as; -a; -amos; -áis; -an

@@ -62,7 +62,7 @@
 | Perfect Continuous | had + been + verb -ing | have + been + verb -ing | will + have + been + verb -ing |
 
 
-### Present Simple ----------------------------------------------------------------------------------------
+### Present Simple
 use for things you do every day/week/year or things which are generally true or always happen\
 can use adverbs (before main verb and after be) and expressions (at the end of a sentence) of frequency\
 `verbs in the infinitive`
@@ -73,7 +73,7 @@ can use adverbs (before main verb and after be) and expressions (at the end of a
 &nbsp;&nbsp;I'm never *ill*.
 
 
-### Present Continuous ------------------------------------------------------------------------------------
+### Present Continuous
 use for things happening now, for temporary things happening around now, to describe a picture or for future arrangements (with a fixed time or place)\
 `verb to be + verb with -ing`
 
@@ -83,7 +83,7 @@ use for things happening now, for temporary things happening around now, to desc
 &nbsp;&nbsp;I *am seeing* a friend tonight.
 
 
-### Present Perfect ---------------------------------------------------------------------------------------
+### Present Perfect
 use to talk about the recent past (without saying the exact time) or to give news\
 in (?) and (-) sentences, use *yet* to ask if something has happened or say if it hasn’t happened\
 in (+) sentences, use *already* to say something happened before now or earlier than expected\
@@ -97,7 +97,7 @@ use *for*/*since* to talk about action/states which started in the past and are 
 &nbsp;&nbsp;I’*ve worked* there since 2005. --- I’*ve lived* there for twenty years.
 
 
-### Present Perfect Continuous -----------------------------------------------------------------------------
+### Present Perfect Continuous
 use for an action that started in the past and still continues in the present (or has just stopped)\
 `have + been + verb with -ing`
 
@@ -105,7 +105,7 @@ use for an action that started in the past and still continues in the present (o
 &nbsp;&nbsp;You *have been going* to school by car.
 
 
-### Past Simple --------------------------------------------------------------------------------------------
+### Past Simple
 use to talk about finished actions in the past\
 `main verb in simple past (for (?) and (-), verb in infinitive after did/didn’t)`
 
@@ -115,7 +115,7 @@ use to talk about finished actions in the past\
 &nbsp;&nbsp;I *didn’t go* to the mall.
 
 
-### Past Continuous -----------------------------------------------------------------------------------------
+### Past Continuous
 use to describe an action in progress at a specific moment in the past\
 `verb to be in past (was/were) + verb with -ing`
 
@@ -124,7 +124,7 @@ use to describe an action in progress at a specific moment in the past\
 &nbsp;&nbsp;You *were studying*.
 
 
-### Past Perfect --------------------------------------------------------------------------------------------
+### Past Perfect
 use when you are already talking about the past and want to talk about an earlier past action (one must precede the other)\
 `had/hadn’t + verb in past participle`
 
@@ -133,7 +133,7 @@ use when you are already talking about the past and want to talk about an earlie
 &nbsp;&nbsp;*Had* you *been* there before?
 
 
-### Past Perfect Continuous --------------------------------------------------------------------------------
+### Past Perfect Continuous
 use when an action was in progress in the past before something else happened\
 `had + been + verb with -ing`
 
@@ -141,7 +141,7 @@ use when an action was in progress in the past before something else happened\
 &nbsp;&nbsp;You *had been going* to school by car.
 
 
-### Future Simple -----------------------------------------------------------------------------------------
+### Future Simple
 use to make predictions, decisions, offers or promises\
 can use shall instead of will in questions (with I/we)\
 `will/won’t + verb in infinitive`
@@ -151,7 +151,7 @@ can use shall instead of will in questions (with I/we)\
 &nbsp;&nbsp;I *will help* you.
 
 
-### Future Continuous ---------------------------------------------------------------------------------------
+### Future Continuous
 use to describe an action in progress at a specific moment in the future\
 `will/won’t + be + verb with -ing`
 
@@ -160,7 +160,7 @@ use to describe an action in progress at a specific moment in the future\
 &nbsp;&nbsp;I *will be reading* Oz soon.
 
 
-### Future Perfect -------------------------------------------------------------------------------------------
+### Future Perfect
 use to indicate that something will be finished at a specific moment in the future\
 can use the prepositions *by* and *in*\
 `will/won’t + have + verb in past participle`
@@ -169,7 +169,7 @@ can use the prepositions *by* and *in*\
 &nbsp;&nbsp;He *will have gone* to school by car in one hour.
 
 
-### Future Perfect Continuous --------------------------------------------------------------------------------
+### Future Perfect Continuous
 use for an action that has already started and will still be in progress at a specific moment in the future\
 `will/won’t + have + been + verb with -ing`
 
@@ -177,7 +177,7 @@ use for an action that has already started and will still be in progress at a sp
 &nbsp;&nbsp;You *will have been going* to school by car.
 
 
-### Be going to ----------------------------------------------------------------------------------------------
+### Be going to
 use to talk about future plans or intentions or make a prediction\
 is similar to present continuous (can use both)\
 `verb to be + going to + verb in infinitive`
